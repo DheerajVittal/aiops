@@ -1,0 +1,15 @@
+[submodule "expense-backend-v1"]
+    path = expense-backend-v1
+    url = https://github.com/DheerajVittal/expense-backend-v1.git
+
+[submodule "expense-frontend-v1"]
+    path = expense-frontend-v1
+    url = https://github.com/DheerajVittal/expense-frontend-v1.git
+
+[submodule "expense-infra-vm-v1"]
+    path = expense-infra-vm-v1
+    url = https://github.com/DheerajVittal/expense-infra-vm-v1.git
+
+[submodule "expense-mysql-v1"]
+    path = expense-mysql-v1
+    url = https://github.com/DheerajVittal/expense-mysql-v1.git
